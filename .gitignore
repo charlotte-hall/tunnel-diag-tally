@@ -1,0 +1,9 @@
+# charlotte-hall/tunnel-diag-tally
+.idea/
+.env.local
+tmp/
+*.bak
+*.swo
+.cache/
+lazy-lock.json
+.DS_Store
