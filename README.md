@@ -1,0 +1,1 @@
+Reads cached LSP diagnostics and SSH tunnel states from a SQLite database path, printing summary counts with an optional -n dry-run mode.
